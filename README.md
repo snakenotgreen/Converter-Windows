@@ -1,14 +1,14 @@
-<img width="392" height="196" alt="image" src="https://github.com/user-attachments/assets/c2f7e36a-fc9b-45c6-b7cd-b54daa033dd4" /># QuickConvert
-
 Легка утиліта для Windows, яка додає швидку конвертацію відео, аудіо, GIF та зображень прямо в контекстне меню Провідника (ПКМ). Працює на базі **FFmpeg** та використовує нативний Win32 API — без зайвих залежностей і важких інтерфейсів.
 
 ## Скріншоти
 
 <!-- Замініть шляхи на свої файли після додавання скріншотів -->
 ![Контекстне меню встановлення]
+
 <img width="392" height="196" alt="image" src="https://github.com/user-attachments/assets/3b628711-0666-4fc2-9d63-1739c75933e2" />
 
 ![Меню через пкм]
+
 <img width="514" height="97" alt="image" src="https://github.com/user-attachments/assets/51a5f939-3fb3-45f0-acbd-c0089d79b411" />
 
 
