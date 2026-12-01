@@ -2,12 +2,12 @@
 
 ## Скріншоти
 
-<!-- Замініть шляхи на свої файли після додавання скріншотів -->
-![Контекстне меню встановлення]
+
+Контекстне меню встановлення
 
 <img width="392" height="196" alt="image" src="https://github.com/user-attachments/assets/3b628711-0666-4fc2-9d63-1739c75933e2" />
 
-![Меню через пкм]
+Меню через пкм
 
 <img width="514" height="97" alt="image" src="https://github.com/user-attachments/assets/51a5f939-3fb3-45f0-acbd-c0089d79b411" />
 
